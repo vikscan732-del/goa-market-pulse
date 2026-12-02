@@ -3,7 +3,7 @@
     "products": [
         {
             "name": "Supari Old  / सुपारी जुनी",
-            "price": "390",
+            "price": "385",
             "icon": "🥥"
         },
         {
@@ -13,7 +13,7 @@
         },
         {
             "name": "Supari Raas Old / सुपारी रास जुनी",
-            "price": "375",
+            "price": "370",
             "icon": "🥥"
         },
         {
@@ -23,7 +23,7 @@
         },
         {
             "name": "Safed Khoka Old / सफेद खोका जुना",
-            "price": "340",
+            "price": "335",
             "icon": "🥥"
         },
         {
@@ -33,7 +33,7 @@
         },
         {
             "name": "Lal Khoka Old / लाल खोका जुना",
-            "price": "330",
+            "price": "325",
             "icon": "🥥"
         },
         {
@@ -43,7 +43,7 @@
         },
         {
             "name": "Vench Old  / वेच जुना",
-            "price": "294",
+            "price": "289",
             "icon": "🥥"
         },
         {
@@ -53,7 +53,7 @@
         },
         {
             "name": "Tukada Old / तुकडा जुना",
-            "price": "302",
+            "price": "295",
             "icon": "🥥"
         },
         {
@@ -63,7 +63,7 @@
         },
         {
             "name": "Bad Vench Old / बादवेच जुना",
-            "price": "200",
+            "price": "195",
             "icon": "🥥"
         },
         {
@@ -83,7 +83,7 @@
         },
         {
             "name": "Kharad Old / खरड जुना",
-            "price": "280",
+            "price": "275",
             "icon": "📦"
         },
         {
