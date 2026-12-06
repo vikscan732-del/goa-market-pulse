@@ -3,72 +3,72 @@
     "products": [
         {
             "name": "Supari Old  / सुपारी जुनी",
-            "price": "385",
+            "price": "378",
             "icon": "🥥"
         },
         {
             "name": "Supari New / सुपारी नवी",
-            "price": "311",
+            "price": "304",
             "icon": "🥥"
         },
         {
             "name": "Supari Raas Old / सुपारी रास जुनी",
-            "price": "370",
+            "price": "365",
             "icon": "🥥"
         },
         {
             "name": "Supari Raas New / सुपारी रास नवी",
-            "price": "300",
-            "icon": "🥥"
-        },
-        {
-            "name": "Safed Khoka Old / सफेद खोका जुना",
-            "price": "335",
-            "icon": "🥥"
-        },
-        {
-            "name": "Safed Khoka New / सफेद खोका नवा",
-            "price": "271",
-            "icon": "🥥"
-        },
-        {
-            "name": "Lal Khoka Old / लाल खोका जुना",
-            "price": "325",
-            "icon": "🥥"
-        },
-        {
-            "name": "Lal Khoka New / लाल खोका नवा",
-            "price": "261",
-            "icon": "🥥"
-        },
-        {
-            "name": "Vench Old  / वेच जुना",
-            "price": "289",
-            "icon": "🥥"
-        },
-        {
-            "name": "Vench New  / वेच नवा",
-            "price": "244",
-            "icon": "🥥"
-        },
-        {
-            "name": "Tukada Old / तुकडा जुना",
             "price": "295",
             "icon": "🥥"
         },
         {
+            "name": "Safed Khoka Old / सफेद खोका जुना",
+            "price": "330",
+            "icon": "🥥"
+        },
+        {
+            "name": "Safed Khoka New / सफेद खोका नवा",
+            "price": "266",
+            "icon": "🥥"
+        },
+        {
+            "name": "Lal Khoka Old / लाल खोका जुना",
+            "price": "320",
+            "icon": "🥥"
+        },
+        {
+            "name": "Lal Khoka New / लाल खोका नवा",
+            "price": "256",
+            "icon": "🥥"
+        },
+        {
+            "name": "Vench Old  / वेच जुना",
+            "price": "284",
+            "icon": "🥥"
+        },
+        {
+            "name": "Vench New  / वेच नवा",
+            "price": "239",
+            "icon": "🥥"
+        },
+        {
+            "name": "Tukada Old / तुकडा जुना",
+            "price": "289",
+            "icon": "🥥"
+        },
+        {
             "name": "Tukada New / तुकडा नवा",
-            "price": "252",
+            "price": "247",
             "icon": "🥥"
         },
         {
             "name": "Bad Vench Old / बादवेच जुना",
-            "price": "195",
+            "price": "190",
             "icon": "🥥"
         },
         {
             "name": "Bad Vench New / बादवेच नवा",
-            "price": "156",
+            "price": "154",
             "icon": "🥥"
         },
         {
@@ -83,12 +83,12 @@
         },
         {
             "name": "Kharad Old / खरड जुना",
-            "price": "275",
+            "price": "269",
             "icon": "📦"
         },
         {
             "name": "Kharad New / खरड नवा",
-            "price": "230",
+            "price": "225",
             "icon": "📦"
         },
         {
