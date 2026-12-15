@@ -3,42 +3,42 @@
     "products": [
         {
             "name": "Supari Old  / सुपारी जुनी",
-            "price": "370",
+            "price": "365",
             "icon": "🥥"
         },
         {
             "name": "Supari New / सुपारी नवी",
-            "price": "297",
-            "icon": "🥥"
-        },
-        {
-            "name": "Supari Raas Old / सुपारी रास जुनी",
-            "price": "360",
-            "icon": "🥥"
-        },
-        {
-            "name": "Supari Raas New / सुपारी रास नवी",
             "price": "290",
             "icon": "🥥"
         },
         {
+            "name": "Supari Raas Old / सुपारी रास जुनी",
+            "price": "357",
+            "icon": "🥥"
+        },
+        {
+            "name": "Supari Raas New / सुपारी रास नवी",
+            "price": "285",
+            "icon": "🥥"
+        },
+        {
             "name": "Safed Khoka Old / सफेद खोका जुना",
-            "price": "325",
+            "price": "320",
             "icon": "🥥"
         },
         {
             "name": "Safed Khoka New / सफेद खोका नवा",
-            "price": "261",
+            "price": "256",
             "icon": "🥥"
         },
         {
             "name": "Lal Khoka Old / लाल खोका जुना",
-            "price": "315",
+            "price": "310",
             "icon": "🥥"
         },
         {
             "name": "Lal Khoka New / लाल खोका नवा",
-            "price": "251",
+            "price": "246",
             "icon": "🥥"
         },
         {
