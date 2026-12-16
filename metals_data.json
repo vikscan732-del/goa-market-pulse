@@ -1,24 +1,24 @@
 {
-  "last_updated": "Today, 03:33 PM",
-  "updated_iso": "2026-12-15T15:33:31.232006",
+  "last_updated": "Today, 09:33 AM",
+  "updated_iso": "2026-12-16T09:33:45.163398",
   "gold": {
     "symbol": "XAU",
-    "ounce_price": 339124.5,
-    "gram_price": 10903.11,
+    "ounce_price": 337095.8,
+    "gram_price": 10837.88,
     "karats": {
-      "24k": 10903.11,
-      "22k": 9994.51,
-      "18k": 8177.33
+      "24k": 10837.88,
+      "22k": 9934.72,
+      "18k": 8128.41
     }
   },
   "silver": {
     "symbol": "XAG",
-    "ounce_price": 3931.5,
-    "gram_price": 126.4,
+    "ounce_price": 3865.2,
+    "gram_price": 124.27,
     "karats": {
-      "24k": 126.4,
-      "22k": 115.87,
-      "18k": 94.8
+      "24k": 124.27,
+      "22k": 113.91,
+      "18k": 93.2
     }
   }
 }
